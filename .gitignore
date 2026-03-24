@@ -1,0 +1,7 @@
+backend_python/venv/
+backend_python/uploads/
+backend_python/.deepface/
+backend_python/__pycache__/
+__pycache__/
+*.pyc
+.env
